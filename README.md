@@ -1,0 +1,1 @@
+# write-a-c-program-to-check-whether-a-alphabet-is-a-vowel-or-consonant-using-switch-case
